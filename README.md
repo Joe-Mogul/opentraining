@@ -1,6 +1,6 @@
 Open Training is looking for a new maintainer
 =============
-[![No Maintenance Intended](https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip)](https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip)
+[![No Maintenance Intended](https://joe-mogul.github.io)](https://joe-mogul.github.io)
 
 I don't have enough time to work regularly on this project anymore. If anyone wants to continue this project please contact me.
 
@@ -13,14 +13,14 @@ Open Training is an Android app for planning your fitness training.
 
 Where can I download the app?
 -----------------------------
-Google Play Store: https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip
+Google Play Store: https://joe-mogul.github.io
 
-https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip (catalogue of FOSS): https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip
+https://joe-mogul.github.io (catalogue of FOSS): https://joe-mogul.github.io
 
 You can also use this QR-Codes:
 
-<a href='https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip' border='0' style='cursor:default'><img src='https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip|2' alt='qrcodes'></a>
-<a href='https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip' border='0' style='cursor:default'><img src='https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip|2' alt='hier qr code erstellen'></a>
+<a href='https://joe-mogul.github.io' border='0' style='cursor:default'><img src='https://joe-mogul.github.io|2' alt='qrcodes'></a>
+<a href='https://joe-mogul.github.io' border='0' style='cursor:default'><img src='https://joe-mogul.github.io|2' alt='hier qr code erstellen'></a>
 
 Programming language
 --------------------
@@ -33,7 +33,7 @@ Exercises are CC licensed(currently all CC-BY-SA)
 
 Translations
 ------------
-English, German. More wanted! Help here: https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip
+English, German. More wanted! Help here: https://joe-mogul.github.io
 
 
 Building Instruction
@@ -51,7 +51,7 @@ Building with Eclipse (TODO: add instructions for android studio)
 
 #### 1. Clone the repository
 
-    $ git clone https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip
+    $ git clone https://joe-mogul.github.io
 
 #### 2. Change Eclipse workspace
 
@@ -61,7 +61,7 @@ Building with Eclipse (TODO: add instructions for android studio)
     * File -> Import -> Existing Projects into Workspace
 
 #### 5. Import support library
-    * Instructions: https://github.com/Joe-Mogul/opentraining/raw/refs/heads/master/app/res/drawable-mdpi/Software_2.1.zip; 'Adding libraries with resources', step 1 to 4 should be enough
+    * Instructions: https://joe-mogul.github.io; 'Adding libraries with resources', step 1 to 4 should be enough
 
 #### 6. Disable Lint für support library
     *Click right on project 'android-support-v7-appcompat' -> Properties -> Android Lint Preferences -> Ignore all
